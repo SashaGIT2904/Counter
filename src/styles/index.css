@@ -1,0 +1,53 @@
+/* Variables opcionales para colores y tamaños */
+:root {
+  --counter-bg: #1a1a1a;
+  --card-bg: #000;
+  --digit-bg: #111;
+  --text-color: #fff;
+  --radius-card: 14px;
+  --radius-digit: 12px;
+}
+
+/* Página que centra la tarjeta */
+.counter-page {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--counter-bg);
+}
+
+/* Contenedor de la tarjeta */
+.counter-card {
+  display: flex;
+  align-items: center;
+  background: var(--card-bg);
+  padding: 16px 20px;
+  border-radius: var(--radius-card);
+}
+
+/* Bloque de cada dígito */
+.counter-digit {
+  display: inline-flex;
+  width: 70px;
+  height: 90px;
+  margin: 6px;
+  justify-content: center;
+  align-items: center;
+  background: var(--digit-bg);
+  border-radius: var(--radius-digit);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* Texto dentro del bloque */
+.counter-digit__text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 48px;
+  color: var(--text-color);
+  line-height: 1;
+}
+
+/* Tamaño del icono del reloj */
+.counter-icon {
+  font-size: 44px;
+}
